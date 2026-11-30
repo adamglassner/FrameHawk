@@ -166,7 +166,7 @@ public static class FrameArt
                     double x = w * (0.04 + i * 0.12 + rnd.NextDouble() * 0.04), size = unit * (0.16 + rnd.NextDouble() * 0.1);
                     Pine(dc, x, h * 0.76, size, Mix(ground, Colors.Black, 0.25 + rnd.NextDouble() * 0.15));
                 }
-                dc.DrawRectangle(Solid(ground), null, new Rect(0, h * 0.75, w, h * 0.25));
+                dc.DrawRectangle(Solid(p.Ground), null, new Rect(0, h * 0.75, w, h * 0.25));
                 dc.DrawRectangle(Alpha(Mix(ground, Colors.Black, 0.2), 255), null, new Rect(0, h * 0.75, w, unit * 0.012));
                 break;
 
